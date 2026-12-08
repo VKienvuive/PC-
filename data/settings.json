@@ -1,0 +1,9 @@
+{
+  "thresh": 20,
+  "sec": 10,
+  "evn_mode": "Lũy tiến 5 bậc EVN (từ 0 kWh)",
+  "hours": 8,
+  "auto": true,
+  "alert": true,
+  "full_alert": true
+}

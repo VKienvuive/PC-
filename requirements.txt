@@ -1,0 +1,6 @@
+psutil>=5.9.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+pandas>=2.0.0
+WMI>=1.5.1; sys_platform == "win32"
+pywin32>=306; sys_platform == "win32"
